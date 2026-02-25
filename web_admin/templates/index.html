@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectXSchool — Редактор сценариев</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <h1>📖 Редактор сценариев ProjectXSchool</h1>
+            <div class="header-actions">
+                <button id="btnSave" class="btn btn-primary">Сохранить всё</button>
+                <span id="status" class="status"></span>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab active" data-tab="story">Сюжет</button>
+            <button class="tab" data-tab="characters">Персонажи</button>
+            <button class="tab" data-tab="backgrounds">Фоны</button>
+            <button class="tab" data-tab="gallery">Галерея</button>
+        </nav>
+
+        <main class="content">
+            <!-- СЮЖЕТ -->
+            <section id="panel-story" class="panel active">
+                <div class="panel-header">
+                    <h2>Сцены и события</h2>
+                    <button class="btn btn-success" onclick="addScene()">+ Добавить сцену</button>
+                </div>
+                <div class="scene-list" id="sceneList"></div>
+                <div id="sceneEditor" class="editor-panel hidden">
+                    <h3>Редактирование сцены</h3>
+                    <div class="form-group">
+                        <label>ID сцены (латиница, без пробелов)</label>
+                        <input type="text" id="sceneId" placeholder="intro, meet_elena">
+                    </div>
+                    <div class="form-group">
+                        <label>Фон</label>
+                        <input type="text" id="sceneBg" placeholder="bg school (из списка фонов)">
+                    </div>
+                    <div class="form-group">
+                        <label>Музыка (путь к файлу)</label>
+                        <input type="text" id="sceneMusic" placeholder="audio/track.ogg">
+                    </div>
+                    <div class="subsection">
+                        <h4>Диалоги</h4>
+                        <button class="btn btn-small" onclick="addDialogue()">+ Фраза</button>
+                        <div id="dialogueList" class="item-list"></div>
+                    </div>
+                    <div class="subsection">
+                        <h4>Выборы (развилки)</h4>
+                        <button class="btn btn-small" onclick="addChoice()">+ Выбор</button>
+                        <div id="choiceList" class="item-list"></div>
+                    </div>
+                    <div class="editor-actions">
+                        <button class="btn btn-primary" onclick="saveScene()">Сохранить сцену</button>
+                        <button class="btn btn-outline" onclick="closeSceneEditor()">Закрыть</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ПЕРСОНАЖИ -->
+            <section id="panel-characters" class="panel hidden">
+                <div class="panel-header">
+                    <h2>Персонажи</h2>
+                    <button class="btn btn-success" onclick="addCharacter()">+ Добавить</button>
+                </div>
+                <div class="char-list" id="charList"></div>
+                <div id="charEditor" class="editor-panel hidden">
+                    <h3>Редактирование персонажа</h3>
+                    <div class="form-group">
+                        <label>Имя</label>
+                        <input type="text" id="charName" placeholder="Елена">
+                    </div>
+                    <div class="form-group">
+                        <label>ID (для кода)</label>
+                        <input type="text" id="charId" placeholder="elena">
+                    </div>
+                    <div class="form-group">
+                        <label>Цвет (#hex)</label>
+                        <input type="text" id="charColor" placeholder="#ffc8c8">
+                    </div>
+                    <div class="form-group">
+                        <label>Описание</label>
+                        <textarea id="charBio" rows="3" placeholder="Биография персонажа"></textarea>
+                    </div>
+                    <div class="subsection">
+                        <h4>Картинки (спрайты)</h4>
+                        <button class="btn btn-small" onclick="addCharImage()">+ Картинка</button>
+                        <div id="charImageList" class="item-list"></div>
+                    </div>
+                    <div class="editor-actions">
+                        <button class="btn btn-primary" onclick="saveCharacter()">Сохранить</button>
+                        <button class="btn btn-outline" onclick="closeCharEditor()">Закрыть</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ФОНЫ -->
+            <section id="panel-backgrounds" class="panel hidden">
+                <div class="panel-header">
+                    <h2>Фоны</h2>
+                    <button class="btn btn-success" onclick="addBackground()">+ Добавить</button>
+                </div>
+                <div class="bg-list" id="bgList"></div>
+            </section>
+
+            <!-- ГАЛЕРЕЯ -->
+            <section id="panel-gallery" class="panel hidden">
+                <div class="panel-header">
+                    <h2>Галерея</h2>
+                    <button class="btn btn-success" onclick="addGalleryItem()">+ Добавить</button>
+                </div>
+                <div class="gallery-list" id="galleryList"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Модалки для диалогов, выборов, картинок -->
+    <div id="modalOverlay" class="modal-overlay hidden">
+        <div id="modalContent" class="modal"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

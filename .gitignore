@@ -1,0 +1,25 @@
+# Ren'Py
+renpy-sdk/
+game/cache/
+game/saves/
+*.rpyc
+__pycache__/
+
+# Web Admin (Next.js)
+web_admin/node_modules/
+web_admin/.next/
+web_admin/venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+log.txt

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "elena",
+    "name": "Елена",
+    "color": "#ffc8c8",
+    "bio": "Рыжеволосая наставница. Любит практику — комплименты, намёки, создание напряжения. Открытая и весёлая.",
+    "images": [
+      {
+        "tag": "elena happy",
+        "file": "images/elena/elena_happy.png"
+      },
+      {
+        "tag": "elena neutral",
+        "file": "images/elena/elena_neutral.png"
+      },
+      {
+        "tag": "elena new",
+        "file": "images/elena/elena_new.png"
+      },
+      {
+        "tag": "elena  agro",
+        "file": "images/elena/elena_agro.png"
+      },
+      {
+        "tag": "elena party",
+        "file": "images/elena/elena_party.png"
+      }
+    ],
+    "icon": "images/elena/icon.png"
+  },
+  {
+    "id": "anna",
+    "name": "Анна",
+    "color": "#c8ffc8",
+    "bio": "Брюнетка, серьёзная и умная. Теория и практика. Библиотека, ролевые сценарии, «полевые» задания.",
+    "images": [
+      {
+        "tag": "anna neutral",
+        "file": ""
+      },
+      {
+        "tag": "anna happy",
+        "file": ""
+      }
+    ]
+  },
+  {
+    "id": "maria",
+    "name": "Мария",
+    "color": "#ffc8ff",
+    "bio": "Блондинка, застенчивая. Любит сад, романы, ароматерапию. Учится создавать атмосферу.",
+    "images": [
+      {
+        "tag": "maria shy",
+        "file": ""
+      },
+      {
+        "tag": "maria happy",
+        "file": ""
+      }
+    ]
+  },
+  {
+    "id": "sokol",
+    "name": "Володя Соколов",
+    "color": "#ffffff",
+    "bio": "Классический прогрррррамист",
+    "images": [
+      {
+        "tag": "sokol_normal",
+        "file": ""
+      },
+      {
+        "tag": "sokol_sad",
+        "file": ""
+      },
+      {
+        "tag": "sokol_headbending",
+        "file": ""
+      }
+    ],
+    "icon": "images/sokol/kling_20260221_IMAGE____________1081_0_1771793060661.png"
+  },
+  {
+    "id": "alice",
+    "name": "Алиса",
+    "color": "#ffffff",
+    "bio": "",
+    "images": [
+      {
+        "tag": "alice neutral",
+        "file": "images/alice/alice_neutral.png"
+      },
+      {
+        "tag": "alice happy",
+        "file": "images/alice/alice_happy.png"
+      }
+    ],
+    "icon": "images/alice/icon.png"
+  },
+  {
+    "id": "hero",
+    "name": "Главный герой",
+    "color": "#ffffff",
+    "bio": "Главный герой, на его месте вполне мог быть ты или я",
+    "images": [
+      {
+        "tag": "hero neutral",
+        "file": "images/hero/hero_neutral.png"
+      },
+      {
+        "tag": "hero happy",
+        "file": "images/hero/hero_happy.png"
+      },
+      {
+        "tag": "hero shy",
+        "file": "images/hero/hero_shy.png"
+      },
+      {
+        "tag": "hero angry",
+        "file": "images/hero/hero_angry.png"
+      }
+    ],
+    "icon": "images/hero/icon.png"
+  }
+]

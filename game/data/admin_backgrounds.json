@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bg school",
+    "file": "images/backgrounds/bg_school.png",
+    "color": "#2c3e50"
+  },
+  {
+    "id": "bg hallway",
+    "file": "images/backgrounds/bg_hallway.png",
+    "color": "#34495e"
+  },
+  {
+    "id": "bg classroom",
+    "file": "images/backgrounds/bg_classroom.png",
+    "color": "#2c3e50"
+  },
+  {
+    "id": "main_menu",
+    "file": "images/backgrounds/bg_new_4.png",
+    "color": "#333333"
+  },
+  {
+    "id": "exam1",
+    "file": "images/backgrounds/exam1.png",
+    "color": "#333333",
+    "animated": false
+  }
+]

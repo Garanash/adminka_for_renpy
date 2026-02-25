@@ -1,0 +1,59 @@
+{
+  "scenes": [
+    {
+      "id": "start",
+      "background": "bg school",
+      "music": "",
+      "dialogues": [
+        {
+          "speaker": "hero",
+          "text": "Ну вот и настал экзамен, я долго к нему готовился. ",
+          "sprite": "hero neutral",
+          "position": "left",
+          "change_background": "exam1"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Кто то все знал и писал, писал, писал..."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Кто то ничего не знал и в недоумении перебирал листки экзамена"
+        },
+        {
+          "speaker": "narrator",
+          "text": "В глубине души ты все знаешь, но стресс и волнение не дает тебе успокоиться, спустя пару минут ты сел и подумал:"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Надо списать",
+          "next": "meet_elena",
+          "effects": {
+            "elena_affection": 1
+          }
+        },
+        {
+          "text": "Пора выйти в туалет ",
+          "next": "meet_anna",
+          "effects": {
+            "anna_affection": 1
+          }
+        },
+        {
+          "text": "Сделать задачу \"на похрен\"",
+          "next": "meet_maria",
+          "effects": {
+            "maria_affection": 1
+          }
+        },
+        {
+          "text": "Собраться и вспомнить все чему тебя учили",
+          "next": "",
+          "effects": {}
+        }
+      ],
+      "scene_transition": "fade"
+    }
+  ]
+}

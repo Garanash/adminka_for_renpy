@@ -1,0 +1,32 @@
+[
+  {
+    "id": "elena_happy",
+    "image": "elena happy",
+    "condition": "persistent.beaten"
+  },
+  {
+    "id": "elena_neutral",
+    "image": "elena neutral",
+    "condition": "persistent.beaten"
+  },
+  {
+    "id": "anna_neutral",
+    "image": "anna neutral",
+    "condition": "persistent.beaten"
+  },
+  {
+    "id": "anna_happy",
+    "image": "anna happy",
+    "condition": "persistent.beaten"
+  },
+  {
+    "id": "maria_shy",
+    "image": "maria shy",
+    "condition": "persistent.beaten"
+  },
+  {
+    "id": "maria_happy",
+    "image": "maria happy",
+    "condition": "persistent.beaten"
+  }
+]
